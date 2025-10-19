@@ -20,6 +20,6 @@ Then I added `/usr/local/etc/init.d/librespot start` to the User Commands sectio
 
 <img width="985" height="96" alt="image" src="https://github.com/user-attachments/assets/506118b5-508f-4d96-9bab-a44c14c72732" />
 
-Reboot!
+Save and Reboot!
 
 Now it should launch librespot and be discoverable on Spotify.
